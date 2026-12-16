@@ -1,0 +1,18 @@
+.root-pane {
+    -fx-background-color: #f4f7fb;
+    -fx-font-size: 14px;
+}
+
+.button {
+    -fx-background-color: #e85d04;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 16;
+    -fx-background-radius: 6;
+}
+
+.result-label {
+    -fx-text-fill: #1d3557;
+    -fx-font-weight: bold;
+    -fx-padding: 8 0 0 0;
+}
